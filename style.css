@@ -1,0 +1,23 @@
+head{
+    background-color: beige;
+    text-align: center;
+
+}
+body{
+    background-color: rgb(112, 13, 13);
+    text-align: center;
+
+}
+h1{
+    text-align: center;
+    text-decoration-color: black;
+}
+#save{
+    background-color: bisque;
+}
+#view{
+    background-color: bisque;
+}
+#remove{
+    background-color: bisque;
+}
